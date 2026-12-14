@@ -1,0 +1,8 @@
+local_settings.py
+.env
+.streamlit/secrets.toml
+.venv/
+__pycache__/
+*.pyc
+screenshots/
+.DS_Store
