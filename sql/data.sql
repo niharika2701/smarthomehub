@@ -798,4 +798,5 @@ INSERT INTO EVENT (EID, DID, TimeStamp, Description) VALUES
   (1, 45, '2026-10-02 17:57:44', 'Person detected'),
   (2, 45, '2026-08-08 13:18:13', 'Person detected'),
   (3, 45, '2026-07-22 20:23:14', 'Person detected'),
-  (4, 45, '2026-12-07 08:37:52', 'Recording started');
+  (4, 45, '2026-12-07 08:37:52', 'Recording started')
+  (1, 49, '2026-12-08 01:00:39', 'GPU Brightness');
