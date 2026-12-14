@@ -23,7 +23,7 @@ A menu-driven application for the SmartHomeHub database, built with MySQL and St
 source .venv/bin/activate
 streamlit run app.py
 ```
-The app opens at http://localhost:8501.
+
 
 ## Project layout
 | File | Purpose |
